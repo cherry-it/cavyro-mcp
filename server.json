@@ -3,7 +3,7 @@
   "name": "com.cavyro/cavyro",
   "title": "Cavyro",
   "description": "Agentic CRM for teams that sell in chat: unified inbox, contacts, deals, projects, tasks, reports.",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "websiteUrl": "https://cavyro.com",
   "repository": {
     "url": "https://github.com/cherry-it/cavyro-mcp",

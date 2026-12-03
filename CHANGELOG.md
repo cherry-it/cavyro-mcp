@@ -2,6 +2,16 @@
 
 Versions match the `com.cavyro/cavyro` entry in the [MCP Registry](https://registry.modelcontextprotocol.io). The hosted server at `https://ai.cavyro.com/mcp` is updated continuously; a new version here means the registry listing changed.
 
+## 1.3.0 (2026-12-03)
+
+- Email in the unified inbox: read and answer email threads next to the chat channels, and start a new email. Like every outgoing message, it is sent only after the user approves it.
+- Scheduled messages: queue a chat message to go out later, then list, change or cancel what is queued. Follow-up reminders can be listed across all chats ("which follow-ups am I late on?").
+- Bulk work: tag or untag many deals, contacts or companies in one call, and assign contacts and companies to teammates in bulk. Contacts and companies now have assignees, like deals.
+- Tags: every new tag gets a color on its own. Renaming, recoloring and deleting a tag is for workspace admins, and a tag that an automation or an unsent campaign still uses cannot be deleted; the error names what uses it.
+- Duplicates: list the contact and company pairs Cavyro thinks are the same record, and dismiss the false ones.
+- Mentions: mark an @mention as handled without replying.
+- Coverage grew from 225 to 238 operations across 24 resources. Still nine tools.
+
 ## 1.2.0 (2026-11-13)
 
 - Unified inbox: WhatsApp, Instagram, LinkedIn, Messenger and Telegram conversations in one `inbox_chat` resource. Read a thread, draft or send a reply (sent only after the user approves it), set follow-up reminders, and compare reply speed and message volume across channels.
